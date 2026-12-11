@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Vite production build
+dist/
+
+# Local environment files; keep the example template shareable
+.env*
+!.env.example
+
+# Package-manager logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Operating-system files
+.DS_Store
+Thumbs.db
